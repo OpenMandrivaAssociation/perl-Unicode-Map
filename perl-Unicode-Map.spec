@@ -4,10 +4,10 @@
 Summary:	Maps charsets from and to utf16 unicode
 Name:		perl-%{module}
 Version:	0.112
-Release:	37
+Release:	38
 License:	GPLv2 or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{module}
+Url:		https://metacpan.org/dist/Unicode-Map
 Source0:	http://www.cpan.org/modules/by-module/Unicode/%{module}-%{version}.tar.bz2
 BuildRequires:	make
 BuildRequires:	perl-devel
